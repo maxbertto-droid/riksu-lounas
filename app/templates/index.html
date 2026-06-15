@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ app_name }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', path='/styles.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <div class="brand-mark">RL</div>
+      <div>
+        <p class="eyebrow">Riihimäen lounaat yhdessä paikassa</p>
+        <h1>{{ app_name }}</h1>
+      </div>
+    </nav>
+    <section class="hero-content">
+      <div>
+        <p class="date-pill">Tänään {{ today }}</p>
+        <h2>Mitä Riihimäellä on lounaaksi?</h2>
+        <p class="hero-copy">Päivän lounaat, hinnat ja lähdelinkit. Tiedot päivittyvät automaattisesti joka aamu.</p>
+      </div>
+      <div class="hero-actions">
+        <button class="primary-button" id="decide-button" type="button">En osaa päättää</button>
+        <button class="secondary-button" id="motivation-button" type="button">Päivän motivaatio</button>
+      </div>
+    </section>
+  </header>
+
+  <main class="page-shell">
+    <section class="panel wheel-panel" id="wheel-panel" aria-live="polite">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow dark">Onnenpyörä</p>
+          <h2>Anna pyörän valita ravintola</h2>
+        </div>
+        <div class="pointer" aria-hidden="true"></div>
+      </div>
+      <canvas id="wheel-canvas" width="520" height="520" aria-label="Ravintolaonnenpyörä"></canvas>
+      <p class="wheel-result" id="wheel-result">Paina nappia ja katso mihin päädytään.</p>
+    </section>
+
+    <section class="panel motivation-panel" id="motivation-panel" aria-live="polite">
+      <p class="eyebrow dark">Päivän motivaatio</p>
+      <p id="motivation-text">Paina nappia nähdäksesi päivän lause.</p>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <p class="eyebrow dark">Päivitetty {{ updated }}</p>
+        <h2>Lounaslista</h2>
+      </div>
+      <form action="/api/refresh" method="post" id="refresh-form">
+        <button class="ghost-button" type="submit">Päivitä nyt</button>
+      </form>
+    </section>
+
+    <section class="lunch-grid">
+      {% for lunch in data.lunches %}
+      <article class="lunch-card status-{{ lunch.status }}">
+        <div class="card-topline">
+          <h3>{{ lunch.name }}</h3>
+          {% if lunch.google_rating and lunch.google_review_count %}
+          <div class="google-rating" aria-label="Google-arvio {{ lunch.google_rating }} tähteä, {{ lunch.google_review_count }} arvostelua">
+            <span class="rating-stars">★</span>
+            <span>{{ "%.1f"|format(lunch.google_rating)|replace(".", ",") }}</span>
+            <span class="review-count">({{ lunch.google_review_count }})</span>
+          </div>
+          {% endif %}
+        </div>
+
+        {% if lunch.price %}
+        <p class="price">{{ lunch.price }}</p>
+        {% endif %}
+
+        {% if lunch.items %}
+        <ul class="menu-list">
+          {% for item in lunch.items %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="empty-state">Lounastietoja ei löytynyt.</p>
+        {% endif %}
+
+        {% if lunch.message %}
+        {% if "Tarkka päivän osio" in lunch.message %}
+        <p class="card-note">Katso lähde</p>
+        {% else %}
+        <p class="card-note">{{ lunch.message }}</p>
+        {% endif %}
+        {% endif %}
+
+        <div class="card-footer">
+          {% if lunch.source_url %}
+          <a href="{{ lunch.source_url }}" target="_blank" rel="noopener noreferrer">Avaa lähde</a>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+  </main>
+
+  <script id="restaurant-data" type="application/json">{{ restaurant_names | tojson }}</script>
+  <script src="{{ url_for('static', path='/app.js') }}"></script>
+</body>
+</html>

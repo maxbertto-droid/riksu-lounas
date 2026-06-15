@@ -1,0 +1,269 @@
+{
+  "app_name": "Riksu Lounas",
+  "date": "2026-06-15",
+  "updated_at": "2026-06-15T18:31:15.426895+03:00",
+  "lunches": [
+    {
+      "name": "Catering Rukola",
+      "items": [
+        "10:30-13:30",
+        "Rukolan herkulliseen lounaseen sisältyy aina runsas salaattipöytä, kasvisvaihtoehto / lisuke, jälkiruoka ja kahvi / tee.",
+        "Lounas 13,50€",
+        "Keittolounas 11€",
+        "Seniorilounas 11€ (klo 12:00 alkaen)",
+        "Opiskelijalounas 11 €",
+        "Juniorilounas 1€ / ikävuosi",
+        "G - gluteeniton | M - maidoton | L - laktoositon",
+        "MAANANTAI 15.6.",
+        "Kukkakaalisosekeitto (L G)",
+        "Possunleike ja savupaprikamajoneesi (L )",
+        "Juustokermaperunat (L G)",
+        "Red curry kana (L G)",
+        "Riisi (L G)"
+      ],
+      "price": "Lounas 13,50 €",
+      "source_url": "https://www.rukola.net/",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.265188+03:00"
+    },
+    {
+      "name": "Estela",
+      "items": [
+        "LOUNASLISTA | Estela",
+        "LOUNASLISTA",
+        "Viikon lounaslistamme:",
+        "​Lounasbuffet avoinna:"
+      ],
+      "price": null,
+      "source_url": "https://www.estela.fi/lounaslista",
+      "status": "partial",
+      "message": "Tarkka päivän osio ei löytynyt, näytetään paras automaattinen poiminta lähdesivulta.",
+      "updated_at": "2026-06-15T18:31:13.287341+03:00"
+    },
+    {
+      "name": "Lounasravintola Sali",
+      "items": [
+        "Pannupihvejä, haudutettua sipulia ja kermakastiketta L/G",
+        "Rapeita kalakeikkeitä ja remouladekastiketta L",
+        "Keitto: Pinaattikeittoa ja keitetttyjä kananmunia L/G"
+      ],
+      "price": null,
+      "source_url": "https://www.lounassali.fi/",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.238366+03:00"
+    },
+    {
+      "name": "Obelix Riihimäki",
+      "items": [
+        "BUFFET 13,70 €",
+        "KANAKEBAB M,G",
+        "• kanakebablihaa mausteisessa tomaattikastikkeessa (M,G)",
+        "• tikkuperunoita (M,G)",
+        "• valkosipulijogurttikastiketta (L,G)",
+        "KANTARELLIPOSSUA L,G Suomi",
+        "• valkosipuli-yrttikermaperunaa (L,G)",
+        "PUNAJUURIPIHVIT M,G,V",
+        "• riisiä (M,G,V)",
+        "• kaurafraichea (M,G,V)",
+        "PAAHDETTUA RUUSUKAALIA M,G",
+        "KEVYT LOUNAS 10,40 € (sis. salaattipöydän ja keiton):",
+        "KOSKENLASKIJAN KALAKEITTOA L,G"
+      ],
+      "price": null,
+      "source_url": "https://www.obelixriihimaki.fi/viikon-lounaslista/",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.326475+03:00"
+    },
+    {
+      "name": "Papa’s Smokery BBQ",
+      "items": [
+        "Lounas :: Papa`s Smokery BBQ",
+        "Lounas",
+        "Lounas arkisin 10:30-14:30",
+        "Lounas sisältää runsaan salaattipöydän, leivät, mehu, maito, vesi, kotikalja, kahvi/tee, jälkiruoka sekä 2-3 lämmintä ruokaa.",
+        "Lounaan hinta 13,50 €",
+        "Eläkeläiset ja opiskelijat 12,50€ korttia näyttämällä",
+        "Lapset 1€/ ikävuosi alle 12 vuotta",
+        "Kesäkuun lounas burgeri on Juusto hampurilainen",
+        "Lihabuffet (G,L)"
+      ],
+      "price": null,
+      "source_url": "https://www.papassmokery.fi/kopio-uutisia/",
+      "status": "partial",
+      "message": "Tarkka päivän osio ei löytynyt, näytetään paras automaattinen poiminta lähdesivulta.",
+      "updated_at": "2026-06-15T18:31:13.157905+03:00"
+    },
+    {
+      "name": "Pizza & Buffa Prisma Riihimäki",
+      "items": [
+        "15.6.",
+        "Lounas: 10:30-19:00.",
+        "Buffantai",
+        "Hinta:",
+        "Jauhelihapihvi ja Paistettu sipuli (L,G), Koskenlaskijan Kylmäsavulohi-Perunavuoka (L,G) ja Hapanimelä Tofu (Veg, G) lisukkeineen sekä pizzavalikoima, salaatti- ja leipäpöytä, ruokajuomat.",
+        "Salaattibuffa",
+        "Salaattibuffa on monipuolinen raikas ja kevyt kokonaisuus, joka tarjoaa vaihtoehdon kevyempään herkutteluun. Hintaan sisältyy runsas salaattipöytä, lämmin kasvis, leipä, ruokajuomat ja kahvi tai tee."
+      ],
+      "price": null,
+      "source_url": "https://www.raflaamo.fi/fi/ravintola/riihimaki/pizza-buffa-prisma-riihimaki/menu/lounas",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:14.289566+03:00"
+    },
+    {
+      "name": "Teatterihotelli Riihimäki",
+      "items": [
+        "Salaattitori",
+        "Bolognesea (L, G)",
+        "Kirjolohipihvit (L)",
+        "Perunamuusi (L, G)",
+        "Kauden kasviksia",
+        "Päivän keitto: Palsternakkakeitto (L, G)",
+        "Jälkiruokavalikoima (L, saatavillla G)",
+        "Kahvi & tee"
+      ],
+      "price": "Lounas 14 €/hlö",
+      "source_url": "https://teatterihotelli.fi/ravintola/lounaslista/",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.030431+03:00"
+    },
+    {
+      "name": "Pancho Villa",
+      "items": [],
+      "price": null,
+      "source_url": "https://panchovilla.fi/ravintolat/riihimaki/",
+      "status": "error",
+      "message": "Haku epäonnistui: HTTPStatusError",
+      "updated_at": "2026-06-15T18:31:13.060746+03:00"
+    },
+    {
+      "name": "Little India",
+      "items": [
+        "BUTTER CHICKEN",
+        "Grillattua kanaa miedossa tomaatti-kermakastikkeessa L,G",
+        "CHICKEN TIKKA MASALA",
+        "Grillattua kanaa sipuli-tomaatti-kermakastikkeessa L,G",
+        "PALAK PANEER",
+        "Pinaattia ja tuorejuustoa sipuli-tomaattikastikkeessa G",
+        "VEG KORMA",
+        "Kasviksia tomaatti-kerma-sipulikastikkeessa L,G",
+        "KADAI TOFU",
+        "Tofun paloja parika-sipuli-tomaattikastikkeessa L,G, V",
+        "LAMB MASALA",
+        "Lammasta sipuli-tomaattikastikkeessa L, G, M"
+      ],
+      "price": null,
+      "source_url": "https://www.littleindia.fi/lounas-lista/",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.304494+03:00"
+    },
+    {
+      "name": "ABC Riihimäki",
+      "items": [
+        "Kebabcia, Aasian makuja ja pizzaa buffetmaailmasta",
+        "Gnocchit savukirjolohi-bearnaisekastikkeessa",
+        "Lindströminpihvit ja paistettua sipulia (G,M)",
+        "Mehevää härkäpapu-kaalipaistosta ja puolukkahilloa (G,M,VE)",
+        "Shawarma-maustettuja uuniporkkanoita (G,M,VE)",
+        "Paahdetut perunat (G,M)",
+        "Aikuinen",
+        "Juniori 8-12v",
+        "Lapsi 3-7v"
+      ],
+      "price": null,
+      "source_url": "https://www.abcasemat.fi/asemat/abc-riihimaki-660967795/noutopoyta-lounas",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.219570+03:00"
+    },
+    {
+      "name": "Midori",
+      "items": [
+        "Midorin lounas julkaistaan tyypillisesti sosiaalisen median tai tilausalustojen kautta. Tarkista päivän tarkka sisältö lähdelinkistä."
+      ],
+      "price": "Buffet noin 10 € arkipäivisin",
+      "source_url": "https://www.facebook.com/RiihimaenRavintolaMidori/",
+      "status": "not_found",
+      "message": "Tälle ravintolalle on lisätty lähdelinkki, mutta automaattista päivän ruokalistaa ei löytynyt luotettavasti.",
+      "updated_at": "2026-06-15T18:31:12.452239+03:00"
+    },
+    {
+      "name": "Jiang Nan Ravintola",
+      "items": [
+        "Naudanlihaa Osterikastikkeella",
+        "Uppopaistettua Possua Hapanimeläkastikkeella",
+        "Paistettua Kanaa",
+        "Teriyaki Kanaa",
+        "Paistettua Tofua",
+        "Paistettua Tulista Kalaa",
+        "Paistettuja Riisinuudeleita",
+        "Peking keitto"
+      ],
+      "price": "Buffet noin 12,90 €",
+      "source_url": "https://ravintola-jiang-nan.webnode.fi/lounas/",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.503027+03:00"
+    },
+    {
+      "name": "Fasetti",
+      "items": [
+        "Porkkana-sose keitto (G,L)",
+        "Sitruuna kanaa (G,L)",
+        "Jauhelihakastike (G,L)",
+        "Jälkiruoka, kahvi/tee"
+      ],
+      "price": "Lounas 13,50 €",
+      "source_url": "https://www.ravintola-fasetti.com/lounas/",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.525670+03:00"
+    },
+    {
+      "name": "Riihitähti",
+      "items": [
+        "Lounas",
+        "Lounasta tarjolla arkisin ma–pe klo 10.00–14.00.",
+        "Tarjoamme arkisin ma–pe maistuvan lounaan, joka sisältää vaihtuvia kotiruokia, raikkaan salaattipöydän sekä kahvin. Tule piipahtamaan ja nauti helppo ja herkullinen lounashetki!",
+        "Kaikki kortit, ePassi, Lounassetelit ja käteistä."
+      ],
+      "price": null,
+      "source_url": "https://riihitahtibistro.fi/",
+      "status": "partial",
+      "message": "Tarkka päivän osio ei löytynyt, näytetään paras automaattinen poiminta lähdesivulta.",
+      "updated_at": "2026-06-15T18:31:15.425326+03:00"
+    },
+    {
+      "name": "La Fresco",
+      "items": [
+        "Lounas – Ristorante La Fresco",
+        "LOUNAS"
+      ],
+      "price": null,
+      "source_url": "https://lafresco.fi/lounas/",
+      "status": "partial",
+      "message": "Tarkka päivän osio ei löytynyt, näytetään paras automaattinen poiminta lähdesivulta.",
+      "updated_at": "2026-06-15T18:31:14.222077+03:00"
+    },
+    {
+      "name": "Ullan Pakari",
+      "items": [
+        "Kanaa feta-tomaattikastikkeessa (L,G) Basmatiriisi (L,G) Kakkopizzabuffet (L) Tulinen kasvissosekeitto (L,G) Päärynärahka (L,G)",
+        "Katso koko viikon ruokalista",
+        "Viikon 25 lounaslista.",
+        "Maanantai",
+        "15.6."
+      ],
+      "price": null,
+      "source_url": "https://www.ullanpakari.fi/",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-15T18:31:13.398101+03:00"
+    }
+  ]
+}

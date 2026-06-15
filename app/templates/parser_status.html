@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parserien tila - {{ app_name }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', path='/styles.css') }}">
+</head>
+<body>
+  <header class="hero compact-hero">
+    <nav class="topbar">
+      <div class="brand-mark">RL</div>
+      <div>
+        <p class="eyebrow">Tekninen näkymä</p>
+        <h1>Parserien tila</h1>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="panel">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="eyebrow dark">Päivitetty {{ updated }}</p>
+          <h2>Hakujen onnistuminen</h2>
+        </div>
+        <a class="ghost-link" href="/">Takaisin lounaisiin</a>
+      </div>
+      <p class="muted">Tässä näkymässä näkyvät tekniset viestit. Tavallisessa lounaslistassa virheet piilotetaan käyttäjäystävällisesti.</p>
+
+      <div class="status-table-wrap">
+        <table class="status-table">
+          <thead>
+            <tr>
+              <th>Ravintola</th>
+              <th>Tila</th>
+              <th>Viesti</th>
+              <th>Lähde</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for lunch in data.lunches %}
+            <tr>
+              <td>{{ lunch.name }}</td>
+              <td><span class="status-badge table-badge status-{{ lunch.status }}">{{ lunch.public_status or status_labels.get(lunch.status, lunch.status) }}</span></td>
+              <td>{{ lunch.message or 'Ei teknistä viestiä.' }}</td>
+              <td>
+                {% if lunch.source_url %}
+                <a href="{{ lunch.source_url }}" target="_blank" rel="noopener noreferrer">Avaa</a>
+                {% else %}
+                —
+                {% endif %}
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
