@@ -1,0 +1,283 @@
+{
+  "app_name": "Riksu Lounas",
+  "date": "2026-06-25",
+  "updated_at": "2026-06-22T19:52:27.391489+03:00",
+  "lunches": [
+    {
+      "name": "Catering Rukola",
+      "items": [
+        "Hernekeitto (L G)",
+        "Talon jauhelihapihvit koskenlaskijan kastikkeessa (L G)",
+        "Perunamuusi (L G)",
+        "Herkkusienipasta ja parmesaani (L )",
+        "Paahdettu kukkakaali (L G)",
+        "Pannukakku, hillo ja kermavaahto (L )"
+      ],
+      "price": null,
+      "google_rating": 4.4,
+      "google_review_count": 171,
+      "source_url": "https://www.rukola.net/",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.268441+03:00"
+    },
+    {
+      "name": "Estela",
+      "items": [],
+      "price": null,
+      "google_rating": 4.6,
+      "google_review_count": 39,
+      "source_url": "https://www.estela.fi/lounaslista",
+      "image_url": "https://static.wixstatic.com/media/ce04c4_2912d509d6eb41b5b443ca88755bbb89~mv2.png/v1/fill/w_781,h_469,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/ChatGPT%20Image%20Jun%2022%2C%202026%2C%2012_19_26%20AM.png",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.282858+03:00"
+    },
+    {
+      "name": "Lounasravintola Sali",
+      "items": [
+        "Pekonista riistakäristystä (EU) ja puolukkasurvosta L/G",
+        "Täysjyväjauhoilla paneroituja kalafileitä ja sitrus-yrttikastiketta L",
+        "Keitto: Kesäkeittoa L/G"
+      ],
+      "price": null,
+      "google_rating": 4.8,
+      "google_review_count": 27,
+      "source_url": "https://www.lounassali.fi/",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.334033+03:00"
+    },
+    {
+      "name": "Obelix Riihimäki",
+      "items": [
+        "Talon maustehunaja paahdettua broileria ja feta-jogurttikastiketta",
+        "Hapanimeläpossua",
+        "Lohimurekepihvit ja tillikermaviilikastiketta",
+        "Valkosipulikermaperunaa",
+        "Paistettua riisiä",
+        "Varhaisperunaa",
+        "Höyrytettyä parsakaalia",
+        "Hernekeittoa",
+        "Pariloitua kuhaa",
+        "Varhaisperunaa, hollandaisekatiketta ja broccoliinia",
+        "Pinaattiraviolit",
+        "k, v",
+        "Vegaanista parmesaanijuustoa",
+        "Halloumi brgr",
+        "Naudan jauhelihapihvi 120",
+        "halloumijuustoa, avokado-tomaattisalsaa, maustekurkkua, salaattia ja tikkuperunoita"
+      ],
+      "price": "15,90e",
+      "google_rating": 4.3,
+      "google_review_count": 743,
+      "source_url": "https://www.obelixriihimaki.fi/viikon-lounaslista/",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.361135+03:00"
+    },
+    {
+      "name": "Papa’s Smokery BBQ",
+      "items": [
+        "Possun fileen ja Rosepippuri kastike (G,L)",
+        "Lasgne (L)"
+      ],
+      "price": null,
+      "google_rating": 4.2,
+      "google_review_count": 340,
+      "source_url": "https://www.papassmokery.fi/kopio-uutisia/",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.304907+03:00"
+    },
+    {
+      "name": "Pizza & Buffa Prisma Riihimäki",
+      "items": [
+        "Koskenlaskijan Jauheliha-Perunavuokaa (L, G), Lyonkana (L,G) ja Inkivääri-Kikhernepataa (VEG, G) lisukkeineen sekä pizzavalikoima, salaatti- ja leipäpöytä, ruokajuomat ja kahvi tai tee."
+      ],
+      "price": null,
+      "google_rating": 3.6,
+      "google_review_count": 385,
+      "source_url": "https://www.raflaamo.fi/fi/ravintola/riihimaki/pizza-buffa-prisma-riihimaki/menu/lounas",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:26.519670+03:00"
+    },
+    {
+      "name": "Teatterihotelli Riihimäki",
+      "items": [
+        "Salaattitori",
+        "Chorizopullat (L, G)",
+        "Gratinoitua turskaa (L, G)",
+        "Tilliperunaa (L, G)",
+        "Kauden kasviksia",
+        "Päivän keitto: Hernekeitto (M, G)",
+        "Teatterihotellin pannukakkua, kermavaahtoa ja mansikkahilloa (L, G)",
+        "Kahvi & tee"
+      ],
+      "price": "Lounas 14 €/hlö",
+      "google_rating": 4.0,
+      "google_review_count": 294,
+      "source_url": "https://teatterihotelli.fi/ravintola/lounaslista/",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.764593+03:00"
+    },
+    {
+      "name": "Pancho Villa",
+      "items": [],
+      "price": null,
+      "google_rating": 5.0,
+      "google_review_count": 1,
+      "source_url": "https://panchovilla.fi/ravintolat/riihimaki/",
+      "image_url": null,
+      "status": "error",
+      "message": "Katso lähde",
+      "updated_at": "2026-06-22T19:52:25.080964+03:00"
+    },
+    {
+      "name": "Little India",
+      "items": [
+        "BUTTER CHICKEN",
+        "Grillattua kanaa miedossa tomaatti-kermakastikkeessa L,G",
+        "CHICKEN VINDALOO",
+        "Maustettua kanaa peruna-inkiväärikastikkeessa L,G",
+        "PANEER DO PIAZA",
+        "Paistettua paneeria sipulin kanssa tomaatikastikkeessa L,G",
+        "KADAI VEG",
+        "Kasviksia paprika-sipuli-tomaattikastikkeessa L,G",
+        "LAMB BHUNA",
+        "Lammasta vahvasti maustetussa cyrry kastikkeessa L,G"
+      ],
+      "price": null,
+      "google_rating": 4.1,
+      "google_review_count": 10,
+      "source_url": "https://www.littleindia.fi/lounas-lista/",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.386480+03:00"
+    },
+    {
+      "name": "ABC Riihimäki",
+      "items": [
+        "Kebabcia, Aasian makuja ja pizzaa buffetmaailmasta",
+        "Makkarapyttipannua ja valkosipulimajoneesia (G,M)",
+        "Shawarma-maustettuja uuniporkkanoita (G,M,VE)",
+        "Maukasta savukylki-kaalipaistosta (G,L)",
+        "Tuorejuusto-pinaattikasvispihvejä (G,L)",
+        "Keitetyt perunat (G,M,VE)"
+      ],
+      "price": null,
+      "google_rating": 3.8,
+      "google_review_count": 4573,
+      "source_url": "https://www.abcasemat.fi/asemat/abc-riihimaki-660967795/noutopoyta-lounas",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.514017+03:00"
+    },
+    {
+      "name": "Midori",
+      "items": [
+        "Midorin lounas julkaistaan tyypillisesti sosiaalisen median tai tilausalustojen kautta. Tarkista päivän tarkka sisältö lähdelinkistä."
+      ],
+      "price": "Buffet noin 10 € arkipäivisin",
+      "google_rating": 4.0,
+      "google_review_count": 232,
+      "source_url": "https://www.facebook.com/RiihimaenRavintolaMidori/",
+      "image_url": null,
+      "status": "not_found",
+      "message": "Katso lähde",
+      "updated_at": "2026-06-22T19:52:24.900966+03:00"
+    },
+    {
+      "name": "Jiang Nan Ravintola",
+      "items": [
+        "Paistettua Kanaa Kesäkurpitsalla",
+        "Teriyaki Ribsit",
+        "Rapeita Kanansiipiä",
+        "Paistettua Kalaa",
+        "Chili Tofu",
+        "Paistettuja Nuudeleita",
+        "Kana-Maissi Keitto"
+      ],
+      "price": "Buffet noin 12,90 €",
+      "google_rating": 4.7,
+      "google_review_count": 82,
+      "source_url": "https://ravintola-jiang-nan.webnode.fi/lounas/",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.668199+03:00"
+    },
+    {
+      "name": "Fasetti",
+      "items": [
+        "Hernekeitto (G,M) Kasvisversio keittiöstä",
+        "Porsaan file sinappikastikkeessa (G,L)",
+        "Fasetin lasagne (L)",
+        "Jälkiruoka, kahvi/tee"
+      ],
+      "price": "Lounas 13,50 €",
+      "google_rating": 4.3,
+      "google_review_count": 24,
+      "source_url": "https://www.ravintola-fasetti.com/lounas/",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.691233+03:00"
+    },
+    {
+      "name": "Riihitähti",
+      "items": [],
+      "price": null,
+      "google_rating": 4.4,
+      "google_review_count": 577,
+      "source_url": "https://riihitahtibistro.fi/lounas/",
+      "image_url": "https://riihitahtibistro.fi/wp-content/uploads/2026/06/lounas-vko25.jpeg",
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:27.389534+03:00"
+    },
+    {
+      "name": "La Fresco",
+      "items": [
+        "Katso lähde"
+      ],
+      "price": null,
+      "google_rating": 4.3,
+      "google_review_count": 686,
+      "source_url": "https://lafresco.fi/lounas/",
+      "image_url": null,
+      "status": "partial",
+      "message": "Katso lähde",
+      "updated_at": "2026-06-22T19:52:26.550890+03:00"
+    },
+    {
+      "name": "Ullan Pakari",
+      "items": [
+        "Nakkistroganoff",
+        "keitetyt perunat",
+        "kakkopizzabuffet",
+        "kalakeitto",
+        "mustikkatriffle",
+        "gluteeniton jälkiruoka pyydettäessä keittiöstä"
+      ],
+      "price": null,
+      "google_rating": 4.2,
+      "google_review_count": 3431,
+      "source_url": "https://www.lounaat.info/lounas/ullan-pakari-riihimaki/riihimaki",
+      "image_url": null,
+      "status": "ok",
+      "message": null,
+      "updated_at": "2026-06-22T19:52:25.721752+03:00"
+    }
+  ]
+}

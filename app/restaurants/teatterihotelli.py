@@ -11,5 +11,18 @@ def get_parser():
             static_note=None,
             google_rating=4.0,
             google_review_count=294,
+            block_stop_patterns=[
+                r"^nauti ravintolassamme",
+                r"^teatterihotelli\s+riihim[äa]ki$",
+                r"^h[äa]meenaukio\s+\d+",
+                r"^vastaanotto$",
+                r"^yrityspalvelut$",
+            ],
+            exclude_patterns=[
+                r"^ma-pe klo",
+                r"^lounaan hinta",
+                r"^leip[äa]p[öo]yt[äa]",
+                r"^muutokset ruokalistaan",
+            ],
         )
     )

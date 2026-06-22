@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import logging
+from datetime import datetime
 from zoneinfo import ZoneInfo
 
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
@@ -17,7 +18,7 @@ def create_scheduler(fetcher: LunchFetcher) -> AsyncIOScheduler:
 
     async def refresh_job() -> None:
         logger.info("Running scheduled lunch refresh")
-        await fetcher.fetch_all()
+        await fetcher.fetch_all(datetime.now(ZoneInfo(TIMEZONE)).date())
 
     scheduler.add_job(
         refresh_job,

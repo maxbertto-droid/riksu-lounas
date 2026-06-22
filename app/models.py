@@ -14,6 +14,7 @@ class LunchResult(BaseModel):
     google_rating: float | None = None
     google_review_count: int | None = None
     source_url: str | None = None
+    image_url: str | None = None
     status: LunchStatus = "not_found"
     message: str | None = None
     updated_at: datetime | None = None

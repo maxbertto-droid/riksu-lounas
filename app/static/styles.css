@@ -402,3 +402,77 @@ button:hover {
   margin-top: 8px;
   margin-bottom: 12px;
 }
+
+.date-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+.date-nav .date-pill {
+  min-width: 190px;
+  justify-content: center;
+  text-align: center;
+}
+
+.date-arrow {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.date-arrow:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.lunch-grid.loading {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.menu-image-link {
+  display: block;
+  margin: 4px 0 16px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.menu-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  background: #fff;
+}
+
+@media (max-width: 640px) {
+  .date-nav {
+    display: flex;
+    width: 100%;
+  }
+
+  .date-nav .date-pill {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}
+
+.date-arrow:disabled,
+.date-arrow:disabled:hover {
+  cursor: not-allowed;
+  opacity: 0.42;
+  transform: none;
+  background: rgba(255, 255, 255, 0.10);
+}

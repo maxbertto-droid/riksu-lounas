@@ -20,7 +20,11 @@
     </nav>
     <section class="hero-content">
       <div>
-        <p class="date-pill">Tänään {{ today }}</p>
+        <div class="date-nav" aria-label="Valitse päivä">
+          <button class="date-arrow" id="prev-day-button" type="button" aria-label="Edellinen päivä">←</button>
+          <p class="date-pill" id="selected-date-label" data-date="{{ selected_date_iso }}" data-min-date="{{ week_start_iso }}" data-max-date="{{ week_end_iso }}">{{ today }}</p>
+          <button class="date-arrow" id="next-day-button" type="button" aria-label="Seuraava päivä">→</button>
+        </div>
         <h2>Mitä Riihimäellä on lounaaksi?</h2>
         <p class="hero-copy">Päivän lounaat, hinnat ja lähdelinkit. Tiedot päivittyvät automaattisesti joka aamu.</p>
       </div>
@@ -51,7 +55,7 @@
 
     <section class="section-heading">
       <div>
-        <p class="eyebrow dark">Päivitetty {{ updated }}</p>
+        <p class="eyebrow dark">Päivitetty <span id="updated-value">{{ updated }}</span></p>
         <h2>Lounaslista</h2>
       </div>
       <form action="/api/refresh" method="post" id="refresh-form">
@@ -59,7 +63,7 @@
       </form>
     </section>
 
-    <section class="lunch-grid">
+    <section class="lunch-grid" id="lunch-grid">
       {% for lunch in data.lunches %}
       <article class="lunch-card status-{{ lunch.status }}">
         <div class="card-topline">
@@ -77,22 +81,24 @@
         <p class="price">{{ lunch.price }}</p>
         {% endif %}
 
+        {% if lunch.image_url %}
+        <a class="menu-image-link" href="{{ lunch.source_url or lunch.image_url }}" target="_blank" rel="noopener noreferrer">
+          <img class="menu-image" src="{{ lunch.image_url }}" alt="{{ lunch.name }} lounaslista">
+        </a>
+        {% endif %}
+
         {% if lunch.items %}
         <ul class="menu-list">
           {% for item in lunch.items %}
           <li>{{ item }}</li>
           {% endfor %}
         </ul>
-        {% else %}
-        <p class="empty-state">Lounastietoja ei löytynyt.</p>
+        {% elif not lunch.image_url %}
+        <p class="empty-state">Katso lähde</p>
         {% endif %}
 
-        {% if lunch.message %}
-        {% if "Tarkka päivän osio" in lunch.message %}
-        <p class="card-note">Katso lähde</p>
-        {% else %}
+        {% if lunch.message and not lunch.image_url %}
         <p class="card-note">{{ lunch.message }}</p>
-        {% endif %}
         {% endif %}
 
         <div class="card-footer">
@@ -106,6 +112,7 @@
   </main>
 
   <script id="restaurant-data" type="application/json">{{ restaurant_names | tojson }}</script>
+  <script id="initial-lunch-data" type="application/json">{{ data.model_dump(mode="json") | tojson }}</script>
   <script src="{{ url_for('static', path='/app.js') }}"></script>
 </body>
 </html>
